@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080b10"/><stop offset=".46" stop-color="#4c1922"/><stop offset=".66" stop-color="#14131a"/><stop offset="1" stop-color="#06070b"/></linearGradient>
+ <linearGradient id="rim" x1="0" x2="0" y2="1"><stop stop-color="#ebcea3"/><stop offset=".25" stop-color="#9f4753"/><stop offset=".65" stop-color="#4d2c30"/><stop offset="1" stop-color="#ae9374"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ffd19a" stop-opacity=".55"/><stop offset="1" stop-color="#a32c46" stop-opacity="0"/></radialGradient>
+ <pattern id="fiber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path fill="#101016" d="M0 0h8v8H0z"/><path fill="#18181e" d="M0 0h4v4H0zM4 4h4v4H4z"/></pattern>
+ <g id="side">
+   <path d="M0 454 370 304 524 346 704 339 840 384 963 385 1055 412 1115 419V560H0Z" fill="#140f14"/>
+   <path d="M0 130 680 338 920 377 1100 417M0 200l766 172 330 45M0 450l1100-29L0 560" stroke="#985946" stroke-width="2"/>
+   <path d="M200 250V460M400 300V450M550 330V444M680 355V442M800 370V437M890 390V432M960 402V431M1010 413V427" stroke="#a86861" stroke-width="2"/>
+   <path d="M0 412 1110 421 0 529" stroke="#d3a470" stroke-width="5" stroke-dasharray="78 14"/>
+   <path d="m0 840 1100-416L0 668" fill="#892d37"/>
+   <path d="m0 840 1100-416L0 668M1100 424 347 878M1100 424 944 897" stroke="#d2a778" stroke-width="3"/>
+   <path d="M0 478 1100 424 0 578M0 628 1100 424 78 845M1100 424 650 890M1100 424 1026 900" stroke="#af5a60" stroke-width="2"/>
+   <path d="M0 504 1100 424M0 704 1100 424M1100 424 815 900" stroke="#fad2a2" opacity=".75"/>
+ </g>
+ <g id="dial"><circle r="32" fill="#07090c" stroke="#945945" stroke-width="2"/><circle r="25" stroke="#ffdda7" stroke-dasharray="2 6"/><circle r="17" fill="url(#fiber)" stroke="#716451"/><path d="m-4 1 5-18L4 1Z" fill="#a73746"/></g>
+ <g id="button"><circle r="16" fill="#290f16" stroke="#ebcc91" stroke-width="2"/><circle r="11" fill="#b03143"/></g>
+ <g id="handle">
+  <path fill="#08090c" fill-rule="evenodd" stroke="url(#rim)" stroke-width="4" d="M909 491Q828 439 800 530Q775 629 817 762Q840 828 906 812L1070 778 1030 742 913 768Q869 773 862 717L855 583Q853 528 915 548Z"/>
+  <path d="M808 531q-18 126 21 231 16 52 89 35" stroke="#bd4a50" stroke-width="4" stroke-dasharray="2 5"/>
+  <path d="m911 514-44 33q-15 13 0 33l69 119 43-138" fill="url(#fiber)" stroke="#5f4440" stroke-width="3"/>
+  <use href="#button" x="896" y="560"/><use href="#button" x="916" y="605"/>
+ </g>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<ellipse cx="1102" cy="422" rx="681" ry="247" fill="url(#glow)"/>
+<use href="#side"/><use href="#side" transform="translate(2200 0) scale(-1 1)"/>
+<path d="M0 480H1600M0 563H1600M0 711H1600M0 447H1600" stroke="#ce8959" opacity=".38"/>
+<path d="M0 0v105l600 33 180 88 535-5 285-154V0ZM0 590l678 67 115 105 455 56 352-236v318H0Z" fill="#08090d" stroke="url(#rim)" stroke-width="4"/>
+<g transform="rotate(-11 1100 636)">
+ <use href="#handle"/><use href="#handle" transform="translate(2200 0) scale(-1 1)"/>
+ <path d="M920 495Q925 467 977 467H1223Q1275 467 1280 495L1300 616 1226 742 1150 804H1050L974 742 900 616Z" fill="url(#fiber)" stroke="url(#rim)" stroke-width="4"/>
+ <rect x="975" y="511" width="250" height="144" rx="13" fill="#0a0c10" stroke="#6f5d4a" stroke-width="3"/>
+ <path d="M993 493H1113" stroke="#e7c18c" stroke-width="10" stroke-dasharray="8 7"/><path d="M1113 493H1216" stroke="#cd3549" stroke-width="10" stroke-dasharray="8 7"/>
+ <path d="M1003 532H1197M1003 630H1197M1052 545V616M1148 545V616" stroke="#8d674b" stroke-width="2"/>
+ <path d="M1004 560h32m-32 10h22m-22 10h30m-30 10h12m-12 10h25m126-40h31m-31 10h17m-17 10h41m-41 10h22m-22 10h29" stroke="#c5a875" stroke-width="4"/>
+ <path d="M1080 551h46l-5 23-17 8 14 6-4 23h-46l3-12h29l2-11h-19l3-12h19l3-12h-31Z" fill="#f4dfb4"/>
+ <use href="#dial" x="1100" y="733"/><use href="#dial" x="1010" y="699"/><use href="#dial" x="1190" y="699"/>
+ <use href="#button" x="948" y="533"/><use href="#button" x="942" y="582"/><use href="#button" x="1252" y="533"/><use href="#button" x="1258" y="582"/>
+</g></svg>
